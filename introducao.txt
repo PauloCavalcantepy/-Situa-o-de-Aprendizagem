@@ -1,0 +1,7 @@
+No início da era da programação, gerenciar as alterações de um software era um processo manual, 
+rudimentar e altamente propenso a erros. Os desenvolvedores dependiam de cópias físicas, anotações
+ou da infame técnica de duplicar pastas e renomeá-las como projeto_final, projeto_final_v2 ou 
+projeto_valendo_este. À medida que os sistemas se tornaram mais complexos e as equipes de
+desenvolvimento cresceram, essa abordagem se mostrou insustentável. A necessidade de rastrear quem
+fez o quê, quando e por que deu origem aos Sistemas de Controle de Versão (VCS), uma evolução que 
+transformou a engenharia de software moderna.
