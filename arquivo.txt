@@ -5,3 +5,13 @@ projeto_valendo_este. À medida que os sistemas se tornaram mais complexos e as 
 desenvolvimento cresceram, essa abordagem se mostrou insustentável. A necessidade de rastrear quem
 fez o quê, quando e por que deu origem aos Sistemas de Controle de Versão (VCS), uma evolução que 
 transformou a engenharia de software moderna.
+
+A história institucional do versionamento começou na década de 1970. O primeiro sistema relevante foi o SCCS (Source Code Control System), desenvolvido em 1972 pela IBM. Pouco depois, na década de 1980, surgiu o RCS (Revision Control System).
+Como funcionava: Eles operavam de forma puramente local. O sistema basicamente guardava "patches" (as diferenças entre um arquivo e outro) em um banco de dados no próprio disco rígido do desenvolvedor.
+O problema: Se o computador quebrasse, o histórico sumia. Além disso, a colaboração em equipe era quase impossível.
+Para resolver o problema da colaboração, os anos 1990 e início dos anos 2000 trouxeram os sistemas centralizados, sendo o CVS (Concurrent Versions System) e, posteriormente, o SVN (Subversion) os maiores representantes.
+Como funcionava: Havia um único servidor central que continha todos os arquivos versionados. Os desenvolvedores faziam o checkout dos arquivos desse servidor para suas máquinas, editavam e enviavam de volta (commit).
+O problema: O servidor central era um ponto único de falha. Se o servidor ficasse offline, ninguém conseguia commitar ou ver o histórico. Se o disco do servidor corrompesse sem backup, todo o histórico do projeto era perdido.
+Em 2005, o cenário mudou drasticamente. A comunidade que desenvolvia o Kernel do Linux precisava de uma ferramenta veloz e eficiente, mas perdeu a licença gratuita do software proprietário que usavam (BitKeeper). Irritado com a situação, Linus Torvalds (o criador do Linux) decidiu criar sua própria ferramenta em apenas algumas semanas: o Git.
+Como funciona: No modelo distribuído (onde também se destaca o Mercurial), os desenvolvedores não fazem apenas o download da última versão dos arquivos; eles clonam o repositório inteiro, incluindo todo o histórico de alterações.
+Vantagens: Cada máquina de um desenvolvedor é um backup completo. O trabalho offline tornou-se trivial, as operações ficaram extremamente rápidas e o gerenciamento de ramificações (branches) passou a ser um processo simples e seguro.
